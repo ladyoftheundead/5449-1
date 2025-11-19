@@ -1,0 +1,7 @@
+#ignorar la carpeta de imagenes
+/img
+
+#ignorar
+*.mp3
+*.mp4
+
